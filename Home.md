@@ -1,1 +1,2 @@
-Welcome to the Olinvas wiki!
+Olinvasに関する情報をまとめていくWiki．  
+プロトコル等の詳細情報などもここに記載していく予定．
