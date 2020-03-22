@@ -1,5 +1,6 @@
 # Olinvasプロトコル(ver.1)について
-Olinvasプロトコルは，Json文字列ベースのテキストプロトコルです．
+Olinvasプロトコルは，Json文字列ベースのテキストプロトコルです．  
+WebSocketのメッセージ部にセットする形で通信を行います．
 ## Client->Server
 ### CreateRoom要求(対象: 全ユーザ)
 - CreateRoom
